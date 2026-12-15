@@ -1,0 +1,11 @@
+{
+  "name": "foodzapp",
+  "version": "1.0.1",
+  "description": "Find food from participating UAE restaurants: browse menus, build a cart, check out and track your FoodZapp orders.",
+  "mcpServers": {
+    "foodzapp": {
+      "httpUrl": "https://mcp.fzorders.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

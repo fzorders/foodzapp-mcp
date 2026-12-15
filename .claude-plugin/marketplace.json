@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "foodzapp",
+  "description": "FoodZapp: order food from participating UAE restaurants with Claude.",
+  "owner": {
+    "name": "Spryntz Technologies L.L.C.",
+    "email": "support@foodzapp.com",
+    "url": "https://foodzapp.com/"
+  },
+  "plugins": [
+    {
+      "name": "foodzapp",
+      "version": "1.0.1",
+      "source": "./",
+      "description": "Find food from participating UAE restaurants: browse menus, build a cart, check out and track your FoodZapp orders.",
+      "category": "productivity",
+      "homepage": "https://mcp.fzorders.com/",
+      "keywords": ["food", "restaurants", "UAE", "Dubai"]
+    }
+  ]
+}

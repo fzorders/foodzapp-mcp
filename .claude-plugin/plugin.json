@@ -1,0 +1,28 @@
+{
+  "name": "foodzapp",
+  "displayName": "FoodZapp",
+  "version": "1.0.1",
+  "description": "Find food from participating UAE restaurants: browse menus, build a cart, check out and track your FoodZapp orders.",
+  "author": {
+    "name": "Spryntz Technologies L.L.C.",
+    "email": "support@foodzapp.com",
+    "url": "https://foodzapp.com/"
+  },
+  "homepage": "https://mcp.fzorders.com/",
+  "repository": "https://github.com/fzorders/foodzapp-mcp",
+  "license": "Proprietary",
+  "keywords": [
+    "food",
+    "food delivery",
+    "restaurants",
+    "pickup",
+    "menu",
+    "order tracking",
+    "UAE",
+    "Dubai"
+  ],
+  "privacyPolicyUrl": "https://fzorders.com/privacy",
+  "termsOfServiceUrl": "https://fzorders.com/terms",
+  "supportUrl": "https://mcp.fzorders.com/guide/track-and-help",
+  "icon": "./assets/foodzapp.png"
+}
