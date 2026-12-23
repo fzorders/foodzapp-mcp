@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "foodzapp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "./",
       "description": "Find food from participating UAE restaurants: browse menus, build a cart, check out and track your FoodZapp orders.",
       "category": "productivity",
