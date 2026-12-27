@@ -11,7 +11,7 @@ https://mcp.fzorders.com/mcp
 ```
 
 - **Transport:** Streamable HTTP. Nothing to download, no API key, no header.
-- **Sign-in:** OAuth in your browser, with your phone number on fzorders.com. In ChatGPT and Claude (web, Desktop, mobile) you can browse restaurants and menus without an account and sign in only to save a cart or order. Agents that run on your computer (Claude Code, Codex, Cursor, Gemini CLI and the rest) sign in before the first search. The sign-in lasts 90 days.
+- **Sign-in:** OAuth in your browser, with your phone number on fzorders.com. In ChatGPT and Claude (web, Desktop, mobile) you can browse restaurants and menus without an account and sign in only to use a delivery address, save a cart or order. Agents that run on your computer (Claude Code, Codex, Cursor, Gemini CLI and the rest) sign in before the first search. The sign-in lasts 90 days.
 - **Server name:** the commands below name it `fzorders`. The Claude Code plugin and the Gemini/Antigravity extension in this repo name it `foodzapp`. Use one route per app, not both, or you get the tools twice.
 
 FoodZapp is operated by Spryntz Technologies L.L.C., Dubai. Support: support@foodzapp.com. [Privacy](https://fzorders.com/privacy) · [Terms](https://fzorders.com/terms)
@@ -102,7 +102,7 @@ Or the server alone: `gemini mcp add --scope user --transport http fzorders http
 
 ### Gemini app (gemini.google.com)
 
-**Settings › Connected Apps › Add a custom app**, paste the address, then pick it with `@` in a chat. Google limits custom apps to personal accounts, 18+, in the US, in English, added on the web. **Not available to customers in the UAE.**
+[Add to Gemini](https://gemini.google.com/customize/connectors?mcp_url=https%3A%2F%2Fmcp.fzorders.com%2Fmcp) on a computer, or **Customise › Connectors › Custom** and paste the address. Press **Next**, then **Connect**, then pick it with `@` in a chat. Google limits custom apps to personal accounts, 18+, in the US, in English, added on the web. Those are Google's published limits; an account that cannot add custom apps does not see **Custom**.
 
 ### Cursor
 
